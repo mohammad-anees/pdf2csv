@@ -1,0 +1,11 @@
+# =====================
+# pyproject.toml
+# =====================
+# [project]
+# name = "pdf2csv"
+# version = "0.1.0"
+# dependencies = [
+#   "pdfplumber",
+#   "typer",
+#   "tqdm"
+# ]
